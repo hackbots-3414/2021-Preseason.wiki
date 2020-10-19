@@ -111,4 +111,30 @@ The merge command takes the latest from main and performs a merge on your workin
 `git commit -m "Completed merge from main"`
 
 The status will tell you what files were modified.  For each of these, you will need to do a git add.  Finally, the commit marks the merge complete.  You can continue making changes, knowing that you have greatly reduced the amount of work your Programming Lead will have to do when you add, commit, push and create your Pull Request.
+
+
+## Ooops - scrap that, I want to go back
+
+If a merge goes wrong, an experiment fails, or you just want to throw away what you have, the reset command will return you to your last commit.
+
+From Git Bash, in the project directory (folder), run:
+
+`git reset --hard`
+
+Your working tree is restored to your last commit.
+
+
+## Bringing an existing tree in sync with 'main' to start a new feature
+
+If your working tree is far behind the main / master branch, it should be updated before creating a new feature branch and starting a new set of changes.  All of your current work should be committed and pushed, or, OK to throw away.
+
+From Git Bash, in the project directory (folder), run:
+
+`git fetch`
+
+`git checkout main`
+
+`git reset --hard`
+
+This updates your local git repository with the latest changes from GitHub (git fetch), switches your working tree to the 'main' branch, and then forces your working tree to match main.  You are now free to do a git checkout -b to create a new branch and start a new set of changes.
  
