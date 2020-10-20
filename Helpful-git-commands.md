@@ -6,9 +6,9 @@ Use Windows Explorer to create a directory to hold your code.
 
 Open Git Bash and enter the following:
 
-`cd
+`cd`
 
-mkdir _folder-name_`
+`mkdir _folder-name_`
 
 ## Clone the GitHub repository
 
@@ -87,7 +87,7 @@ When you want others to work with your changes, it's time to create a Pull Reque
 
 A new page will display showing all of your changes on your branch since the branch was created or the last pull request.  Leave a comment in the comment window about what you've done, how you know it won't break other code, and why it is time to merge it to main / master.  
 
-Click the gear next to Reviewers to the right of the comment box.  Type `sravani` in the box and click `SravaniDash`.  Sravani will review the code and complete the merge to main / master.  
+Click the gear next to Reviewers to the right of the comment box.  Type `sra` in the box and click the Programming Lead's name.  She will review the code and complete the merge to main / master.  
 
 ## Merging changes on main / master to your branch
 
