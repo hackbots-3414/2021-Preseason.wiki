@@ -7,6 +7,7 @@ Use Windows Explorer to create a directory to hold your code.
 Open Git Bash and enter the following:
 
 `cd
+
 mkdir _folder-name_`
 
 ## Clone the GitHub repository
