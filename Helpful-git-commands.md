@@ -137,5 +137,7 @@ From Git Bash, in the project directory (folder), run:
 
 `git reset --hard`
 
-This updates your local git repository with the latest changes from GitHub (git fetch), switches your working tree to the 'main' branch, and then forces your working tree to match main.  You are now free to do a git checkout -b to create a new branch and start a new set of changes.
+`git pull`
+
+This updates your local git repository with the latest changes from GitHub (git fetch), switches your working tree to the 'main' branch, drops any changes (git reset), and then pulls your working tree ahead to match main.  You are now free to do a git checkout -b to create a new branch and start a new set of changes.
  
